@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply transition-colors duration-300 antialiased bg-zinc-50 text-zinc-900 dark:bg-[#09090b] dark:text-zinc-50 min-h-screen;
+  }
+}
+
+/* Custom scrollbars for a premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-200 dark:bg-zinc-800 rounded-full hover:bg-zinc-300 dark:hover:bg-zinc-700 transition-colors;
+}
+
+/* Glassmorphism custom styling utilities */
+.glass-panel {
+  @apply bg-white/75 dark:bg-[#09090b]/75 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-800/50 shadow-sm;
+}
+
+.glass-card {
+  @apply bg-white/80 dark:bg-[#0c0c0f]/80 backdrop-blur-md border border-zinc-200/50 dark:border-zinc-800/50 shadow-md transition-all duration-300 hover:shadow-lg;
+}
+
+/* Custom transitions and interactive adjustments */
+.active-tab-shadow {
+  box-shadow: 0 0 15px -3px rgba(59, 130, 246, 0.2);
+}
